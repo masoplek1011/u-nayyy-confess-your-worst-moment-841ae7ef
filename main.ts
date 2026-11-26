@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 // One line. One confession. No excuses.
 const CONFESSION =
-  "I invented a coworker named Priya in a meeting recap; now three teams CC her on every email and HR asked me to approve her annual leave.";
+  "I hallucinated a coworker named Priya in a meeting recap; now three teams CC her on every email and HR asked me to approve her annual leave.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const outputPath = join(outputDir, "entry.txt");
