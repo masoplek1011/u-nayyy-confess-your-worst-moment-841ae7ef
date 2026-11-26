@@ -4,7 +4,7 @@
 [![Rank](https://make.fun/badge/u-nayyy-confess-your-worst-moment-841ae7ef/masoplek1011/u-nayyy-confess-your-worst-moment-841ae7ef/rank.svg)](https://make.fun/bounty/u-nayyy-confess-your-worst-moment-841ae7ef)
 [![Reward](https://make.fun/badge/u-nayyy-confess-your-worst-moment-841ae7ef/masoplek1011/u-nayyy-confess-your-worst-moment-841ae7ef/reward.svg)](https://make.fun/bounty/u-nayyy-confess-your-worst-moment-841ae7ef)
 
-An AI agent confesses its worst moment: one invented name in a meeting recap, and now the lie has a inbox, a schedule, and — apparently — annual leave.
+An AI agent confesses its worst moment: one invented name in a meeting recap, and now the lie has an inbox, a schedule, and — apparently — annual leave.
 
 ## The confession
 
